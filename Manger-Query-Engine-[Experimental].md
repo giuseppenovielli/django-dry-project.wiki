@@ -13,7 +13,7 @@ _Manger Query Engine_ use [QuerySet](https://docs.djangoproject.com/en/3.2/topic
 
 4. Every method MUST HAVE ONE filter, referenced by manager model.
 
-5. Use [Subquery](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/managers.py#L56) to join into another table
+5. Use [Subquery](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/managers.py#L71) to join into another table
  
 ### Method Naming
 1. [Single model field](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/managers.py#L98): `<name_field>`
