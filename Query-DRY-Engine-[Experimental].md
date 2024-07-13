@@ -10,7 +10,7 @@ _Manger Query Engine_ use [QuerySet](https://docs.djangoproject.com/en/3.2/topic
 2. [QuerySet](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/querysets.py#L78) class (use [QuerySet class](https://docs.djangoproject.com/en/3.2/topics/db/managers/#creating-a-manager-with-queryset-methods)) is stored into [querysets.py](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/querysets.py) file.
 Into QuerySet class write ALL queries.
 
-2. [Manager](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/managers.py#L12) class (use [QuerySet as base, class created into step 2](https://docs.djangoproject.com/en/3.2/topics/db/managers/#creating-a-manager-with-queryset-methods)) is stored into [managers.py](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/managers.py) file.
+2. [Manager](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/managers.py#L12) class (use [QuerySet as base class, created into step 2](https://docs.djangoproject.com/en/3.2/topics/db/managers/#creating-a-manager-with-queryset-methods)) is stored into [managers.py](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/managers.py) file.
 
 3. For each model's field write a [Single Method](https://github.com/giuseppenovielli/django_dry_project/blob/main/src/motorizations/querysets.py#L81)
 
