@@ -1,1 +1,1 @@
-Welcome to the django_dry_project wiki!
+Welcome to the django-dry-project wiki!
